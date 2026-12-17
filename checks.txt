@@ -1,0 +1,11 @@
+order 24: 72 comparisons; max abs discrepancy 1.86e-13
+order 40: 72 comparisons; max abs discrepancy 2.52e-17
+normalization, sign and omission controls rejected
+
+4032 collinear configurations; 23808 visible components recovered
+strict overlap, point contact and gap distinguished
+
+L=8 jet: orders 0..6 vanish, next need not; real transverse control rejected
+top coefficients: 8 exact orientation/order tests
+adjoint sign and Jacobian checked in both directions; wrong sign rejected
+Liouville and zero-energy reconstruction identities passed
